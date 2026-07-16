@@ -1,0 +1,24 @@
+Modelo básico de datos - Petición en 3 Clics
+
+Entidad: Ciudadano
+Sirve para almacenar la información básica de las personas que crean o apoyan una petición.
+
+Atributos:
+- id_ciudadano
+- nombre
+- correo_electronico
+- ciudad
+
+Entidad: Causa
+Sirve para registrar las peticiones o causas creadas por los ciudadanos, junto con su información y el número de apoyos recibidos.
+
+Atributos:
+- id_causa
+- titulo
+- descripcion
+- fecha_creacion
+- total_apoyos
+
+Relación:
+- Un ciudadano puede crear una o varias causas.
+- Una causa puede recibir el apoyo de muchos ciudadanos.
